@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+</head>
+<body style="background-color: black; color: white;"></body></html>
+<body>
+    <center>
+        
+        <h1><u>Registration Form</u></h1>
+    </center>
+        <img src="stplan.png" alt="registration" height="600px" width="1000px">
+        <br>
+        <br>
+        <center>
+        <h1><q>Welcome To Tech-Event</q></h1><h3><q>Please Register Your Year</q></h1></h3>
+    </center>
+    <br>
+    <br>
+    <center>
+<form>
+        <table>
+            <tr><form method="get" action="stdata.php">
+            
+                <td>Enter your year :</td><td><input type="text" name="user"></td>
+                <tr>
+                    <td><input type ="submit" value="getdata"></td>
+                </tr>
+            </tr>
+        </table>
+    </form>
+        <hr>
+
+
+
+</html>
+
+      
+        
+    </center>
